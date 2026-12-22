@@ -1,0 +1,5 @@
+flask
+requests
+yt-dlp[default,curl-cffi]
+imageio-ffmpeg
+shazamio
